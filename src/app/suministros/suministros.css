@@ -1,0 +1,37 @@
+.ivanna{
+text-align: center;
+color: rgb(170, 111, 156);
+font-style: italic;
+font-family: 'Times New Roman', cursive;
+} 
+.barra {
+  background-color: lab(0% 0 0); /* rojo Bootstrap */
+  color: rgb(255, 184, 237);              /* texto blanco */
+    display: flex;
+  justify-content: space-between; /* crea espacio entre los elementos */
+  padding: 20px 20px;
+}
+.celeste {
+font-style: unset;
+color: rgb(255, 255, 255);              /* texto blanco */
+}
+.dereck{
+  font-style: italic;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 28px;   /* aumenta el tamaño */
+}
+.centrado{
+  text-align: center;
+}
+.tabla {
+  background-color: lab(78.92% 22.17 -13.03); /* rojo Bootstrap */
+  color: rgb(255, 255, 255);              /* texto blanco */
+  border-collapse: collapse;
+  border: 3px solid rgb(185, 153, 177); /* Color del borde */
+  border-radius: 6px;
+}
+.relleno{
+  border-collapse: collapse;
+  border: 3px solid rgb(206, 178, 199);
+  border-radius: 6px;
+}

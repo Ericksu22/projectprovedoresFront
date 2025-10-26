@@ -1,0 +1,525 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="barra container-fluid">
+        <a class="dereck celeste navbar-brand" href="#">Proyecto</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="celeste nav-link " aria-disabled="true" (click)="metodoprincipal()">Principal</a>
+                </li>
+                <li class="nav-item">
+                    <a class="celeste nav-link " aria-current="page" (click)="metodobitacora()">Bitacora</a>
+                </li>
+                <li class="nav-item">
+                    <a class="celeste nav-link" (click)="metodoreportes()">Reportes</a>
+                </li>
+                <li class="nav-item">
+                    <a class="celeste nav-link " aria-disabled="true" (click)="metodosuministros()">Suministros</a>
+                </li>
+                <li class="nav-item">
+                    <a class="celeste nav-link " aria-disabled="true" (click)="metodoacciones()">Acciones</a>
+                </li>
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+            <button type="button" class="btn btn-danger" style="margin-left: 5px;">salir</button>
+        </div>
+    </div>
+</nav>
+
+
+<br>
+
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col">
+            <h1 class="ivanna">⸻♡⸻⸻⸻Proyecto Proveedores⸻⸻⸻♡⸻</h1>
+        </div>
+    </div>
+</div>
+
+<br>
+
+<div *ngIf="pantalla==0">
+    <div class="container-fluid">
+        <div class="row mt-3">
+            <div class="col-4">
+                <div class="centrado">
+                    <div class="card " style="width: 18rem; margin-left: 100px;">
+                        <img src="assets/estilista.png" class="card-img-top">
+                        <div class="card-body ">
+                            <h3 (click)="estilista()" class="cursores letradecorada">estilistas</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-4">
+                <div class="card" style="width: 18rem; margin-left: 100px;">
+                    <img src="assets/unascolor.png" class="card-img-top">
+                    <div class="card-body">
+                        <h3 (click)="manicurista()" class="cursores letradecorada">Manicuristas</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-4">
+                <div class="card" style="width: 18rem; margin-left: 100px;">
+                    <img src="assets/peluquero.png">
+                    <div class="card-body">
+                        <h3 (click)="barbero()" class="cursores letradecorada">barbero</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div class="row">
+            <div class="col-6">
+                <div class="card" style="width: 18rem; margin-left: 400px;">
+                    <img src="assets/maquillaje.png">
+                    <div class="card-body">
+                        <h3 (click)="maquillista()" class="cursores letradecorada">maquillista</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="card" style="width: 18rem; margin-left: 100px;">
+                    <img src="assets/promocion.png">
+                    <div class="card-body">
+                        <h3 (click)="promocion()" class="cursores letradecorada">Promoción</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col">
+            <div class="card" style="width: 110px; height: 105px; margin-left: 100px;">
+                <img src="assets/estilista.png">
+                <div class="card-body">
+                    <p (click)="estilista()" class="cursores letradecorada">Estilista</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card" style="width: 110px; height: 105px; margin-left: 100px;">
+                <img src="assets/unascolor.png">
+                <div class="card-body">
+                    <p (click)="manicurista()" class="cursores letradecorada">Manicurista</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card" style="width: 110px; height: 105px; margin-left: 100px;">
+                <img src="assets/peluquero.png">
+                <div class="card-body">
+                    <p (click)="barbero()" class="cursores letradecorada">Barbero</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card" style="width: 110px; height: 105px; margin-left: 100px;">
+                <img src="assets/maquillaje.png">
+                <div class="card-body">
+                    <p (click)="maquillista()" class="cursores letradecorada">Maquillista</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card" style="width: 110px; height: 105px; margin-left: 100px;">
+                <img src="assets/promocion.png">
+                <div class="card-body">
+                    <p (click)="promocion()" class="cursores letradecorada">Promoción </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<br>
+
+<div *ngIf="pantalla==1">
+    <div class="container-fluid">
+        <div class="row mt-3">
+            <div class="col-4">
+                <div class="card full-height scrollparacarta" style="width:100%">
+                    <div class="card-body">
+                        <ul class="list-group">
+                            <li class="list-group-item" (click)="recibeestilista('Permanente en cabello pequeño')">
+                                Permanente en cabello pequeño</li>
+                            <li class="list-group-item" (click)="recibeestilista('Permanente en caabello mediano')">
+                                Permanente en caabello mediano</li>
+                            <li class="list-group-item" (click)="recibeestilista('permanente de cabello largo')">
+                                Permanente en cabello largo</li>
+                            <li class="list-group-item" (click)="recibeestilista('corte de mujer en punta')">Corte de
+                                mujer en punta</li>
+                            <li class="list-group-item" (click)="recibeestilista('Corte con estilo')">Cortes con estilo
+                            </li>
+                            <li class="list-group-item"
+                                (click)="recibeestilista('Tinturado de cabello pequeño en un solo tono')">Tinturado de
+                                cabello pequeñp en un solo tono</li>
+                            <li class="list-group-item"
+                                (click)="recibeestilista('Tinturado de cabello mediano en un solo tono')">Tinturado de
+                                cabello mediano en un solo tono</li>
+                            <li class="list-group-item"
+                                (click)="recibeestilista('Tinturado de cabello largo en un solo tono')">Tinturado de
+                                cabello largo en un solo tono</li>
+                            <li class="list-group-item"
+                                (click)="recibeestilista('Tinturado segun el largo y abundancia en un solo tono desde')">
+                                Tinturado segun el largo y abundancia en un solo tono desde</li>
+                            <li class="list-group-item"
+                                (click)="recibeestilista('Tinturado de cabello llevando tinte el cliente desde')">
+                                Tinturado de cabello llevando tinte el cliente desde</li>
+                            <li class="list-group-item" (click)="recibeestilista('Balayage pequeño desde')">Balayage
+                                pequeño desdde</li>
+                            <li class="list-group-item" (click)="recibeestilista('Balayage mediano')">Balayage mediano
+                            </li>
+                            <li class="list-group-item" (click)="recibeestilista('Balayage largo')">Balayage largo</li>
+                            <li class="list-group-item" (click)="recibeestilista('Mechas pequeñas')">Mechas pequeñas
+                            </li>
+                            <li class="list-group-item" (click)="recibeestilista('Mechas medianas')">Mechas medianas
+                            </li>
+                            <li class="list-group-item" (click)="recibeestilista('Mechas largas desde')">Mechas largas
+                                desde</li>
+                            <li class="list-group-item" (click)="recibeestilista('Rayitos en cabello corto')">Rayitos en
+                                cabello corto</li>
+                            <li class="list-group-item" (click)="recibeestilista('Rayitos en cabello mediano')">Rayitos
+                                en cabello mediano</li>
+                            <li class="list-group-item" (click)="recibeestilista('Rayitos en cabello largo')">Rayitos en
+                                cabello largo</li>
+                            <li class="list-group-item" (click)="recibeestilista('Rayito en cabello extra largo')">
+                                Rayito en cabello extra largo</li>
+                            <li class="list-group-item" (click)="recibeestilista('Baby light en cabello corto')">Baby
+                                light en cabello corto</li>
+                            <li class="list-group-item" (click)="recibeestilista('Baby light en cabello mediano')">Baby
+                                light en cabello mediano</li>
+                            <li class="list-group-item" (click)="recibeestilista('Baby light en cabello largo')">Baby
+                                light en cabello largo</li>
+                            <li class="list-group-item" (click)="recibeestilista('Keratina pequeña')">Keratina pequeña
+                            </li>
+                            <li class="list-group-item" (click)="recibeestilista('Keratina mediana')">Keratina mediana
+                            </li>
+                            <li class="list-group-item" (click)="recibeestilista('Keratina larga desde')">Keratina larga
+                                desde</li>
+                            <li class="list-group-item" (click)="recibeestilista('Keratina pequeña africana')">Keratina
+                                pequeña africana</li>
+                            <li class="list-group-item" (click)="recibeestilista('Keratina mediana africana')">Keratina
+                                mediana africana</li>
+                            <li class="list-group-item" (click)="recibeestilista('Keratina larga africana desde')">
+                                Keratina larga africana desde</li>
+                            <li class="list-group-item"
+                                (click)="recibeestilista('Depilación de ceja con navaja o gilet')">Depilación de cejas
+                                con navaja o gilet</li>
+                            <li class="list-group-item" (click)="recibeestilista('Depilación de ceja con cera')">
+                                Depilación de ceja con cera</li>
+                            <li class="list-group-item" (click)="recibeestilista('Depilación de bigote femenino')">
+                                Depilación de bigote femenino</li>
+                            <li class="list-group-item" (click)="recibeestilista('Peinado sencillo')">Peinado sencillo
+                            </li>
+                            <li class="list-group-item" (click)="recibeestilista('Maquillaje sencillo')">Maquillaje
+                                sencillo</li>
+                            <li class="list-group-item" (click)="recibeestilista('Cepillado corto')">Cepillado corto
+                            </li>
+                            <li class="list-group-item" (click)="recibeestilista('Cepillado mediano')">Cepilado mediano
+                            </li>
+                            <li class="list-group-item" (click)="recibeestilista('Cepillado largo')">Cepillado largo
+                            </li>
+                            <li class="list-group-item" (click)="recibeestilista('Planchado corto')">Planchado corto
+                            </li>
+                            <li class="list-group-item" (click)="recibeestilista('Planchado mediano')">Planchado mediano
+                            </li>
+                            <li class="list-group-item" (click)="recibeestilista('Planchado largo')">Planchado largo
+                            </li>
+                            <li class="list-group-item"
+                                (click)="recibeestilista('Ondas medianad dependiendo el largo')">Ondas medianas
+                                dependiendo el largo</li>
+                            <li class="list-group-item" (click)="recibeestilista('Baño de colores')">Baño de colores
+                            </li>
+                            <li class="list-group-item" (click)="recibeestilista('Botox capilar')">Botox capilar</li>
+                            <li class="list-group-item" (click)="recibeestilista('Botox capilar con ampolla')">Botox
+                                capilar con ampolla</li>
+                            <li class="list-group-item" (click)="recibeestilista('Tratamiento capilar')">Tratamiento
+                                capilar</li>
+                            <li class="list-group-item" (click)="recibeestilista('Tratamiento capilar organico')">
+                                Tratamiento capilar organico</li>
+                            <li class="list-group-item" (click)="recibeestilista('Peinado con apliques o trenzas')">
+                                Peinado con apliques o trenzas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-8">
+                <div class="card full-height scrollparacarta" style="width: 100%;">
+                    <div class="card-body">
+                        <div class="letradecorada">
+                            <div class="letradecorada">
+                                <h5 class="card-title">Factura</h5>
+                            </div>
+                        </div>
+                        <ul *ngFor="let item of factura">
+                            <li>{{item}}</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<br>
+<br>
+
+<div *ngIf="pantalla==2">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-4">
+                <div class="card full-height scrollparacarta" style="width:100%">
+                    <div class="card-body">
+                        <ul class="list-group">
+                            <li class="list-group-item" (click)="recibemanicurista('Manicure en hombres')">Manicure en
+                                hombres</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Pedicure en hombres')">Pedicure en
+                                hombres</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Manicure y pedicure sencillo en un solo tonoo o francés')">
+                                Manicure y pedicure sencillo en un solo tono o francés</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Manicure sencillo en un solo tono o francés')">Manicure
+                                sencillo en un solo tono o franés</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Pedicure diseño esmaltado tradicional y pedrería')">Pedicure
+                                diseño esmaltado tradicional y pedrería</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Diseño en uñas')">Diseño por uñas
+                            </li>
+                            <li class="list-group-item" (click)="recibemanicurista('Diseño 3D en uñas')">Diseño 3D en
+                                uñas</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Semipermanente en manos')">
+                                Semipermanente en manos</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Semipermanente en pies')">
+                                Semipermanente en pies</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Semipermanente de manos con diseñeo y piedrería')">
+                                Semipermanente de manos con diseño y piedreria</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Semipermanente de pies con diseño y piedrería')">
+                                Semipermanente de pies con diseño y piedreria</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Retiro de semipermanente de manos')">Retiro de
+                                semipermanente de manos</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Retio de semipermanente de pies')">
+                                Retiro de semipermanente de pies</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Retiro de semipermanente de manos y pies')">Retiro de
+                                semipermanentes de manos y pies</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Retiro de base acrílica de manos')">
+                                Retiro de base acrílica de manos</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Retiro de base acrílica de pies')">
+                                Retiro de base acrílica de pies</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Retiro de base acrílica de manos y pies')">Retiro de base
+                                acrílica de manos y pies</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Retiro de acripie')">Retiro de
+                                acripie</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Retiro de poli gel/soft')">Retiro de
+                                poli gel/soft gel</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Promoción semipermanente manos y pies en un solo tono')">
+                                Promoción semipermanente manos y pies en un solo tono</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Poli gel solo un tono o francés(nivel largo)')">Poli Gel
+                                Solo un tono o francés (nivel de largo)</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Poli gel con diseño 3D desde (nivel de largo)')">Poli Gel
+                                con diseño 3D desde (nivel de largo)</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Acripie un solo tono o francés con piedrita pie(nivel de largo)')">
+                                Acripie un solo tono o francés con piedrita Pie (nivel de largo)</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Parafina de manos')">Parafina de
+                                manos</li>
+                            <li class="list-group-item" (clicl)="recibemanicurista('Parafina de pies')">Parafina de pies
+                            </li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Promoción parafina de manos y pies0')">Promoción parafina de
+                                manos y pies</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Soft gel en un solo tono(nivel de largo)')">Soft gel en un
+                                solo tono (nivel de largo)</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Depilación de cejas con navaja o gilet')">Depilación de
+                                cejas con navaja o gilet</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Depilación de cejas con cera')">
+                                Depilación de cejas con cera</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Nivelación con base rubber un solo tono (civel de largo)')">
+                                Nivelación con base rubber un solo tono (nivel de largo)</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Aplicación de pestañas individual')">Aplicación de pestañas
+                                individual</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Aplicación de pestañas llevadas por el cliente')">Aplicación
+                                de pestañas llevadas por el cliente</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Pigmentación de cejas')">
+                                Pigmentación de cejas</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Promoción despigmentación de cejas y pestañas individual')">
+                                Promoción despigmentación de cejas y pestañas individual</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Uñas acrílicas sencillas un solo tono(nivel de largo)')">
+                                Uñas acrílicas sencillas un solo tono (nivel de largo)</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Uñas acrílicas sencillas baby boomer(nivel de largo)')">Uñas
+                                acrílicas sencillas baby boomer (nivel de largo)</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Uñas acrílicas con relieve y aplique(nivel de largo)')">Uñas
+                                acrílicas con relieve y aplique (nivel de largo)</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Limpieza de manicure')">Limpieza de
+                                manicure</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Limpieza en pedicure')">Limpieza en
+                                pedicure</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Limpieza de manicure y pedicure')">
+                                Limpieza de manicure y pedicure</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Limpieza podolica')">Limpieza
+                                podolica</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Baño de uñas acrílicas en la misma uña un solo tono(nivel de largo)')">
+                                Baño de uñas acrílicas en la misma uña un solo tono (nivel de largo)</li>
+                            <li class="list-group-item"
+                                (click)="recibemanicurista('Reconstrucción de uñas acrílicas(nivel de largo)')">
+                                Reconstrucción de uñas acrílicas (nivel de largo)</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Limpieza facial básica')">LImpieza
+                                facial básica</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Limpieza facial profunda')">Limpieza
+                                facial profunda</li>
+                            <li class="list-group-item" (click)="recibemanicurista('Limpieza podologica')">Limpieza
+                                podologica</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-8">
+                <div class="card full-height scrollparacarta" style="width: 100%;">
+                    <div class="card-body">
+                        <div class="letradecorada">
+                            <h5 class="card-title">Factura</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div *ngIf="pantalla==3">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-4">
+                <div class="card full-height scrollparacarta" style="width:100%">
+                    <div class="card-body">
+                        <ul class="list-group">
+                            <li class="list-group-item" (click)="recibebarbero('Corte clásico')">Corte clásico</li>
+                            <li class="list-group-item" (click)="recibebarbero('Corte con estilo moderno desde')">Corte
+                                con estilo moderno desde</li>
+                            <li class="list-group-item" (click)="recibebarbero('Depilación con cera de ceja')">
+                                Depilación con cera de ceja</li>
+                            <li class="list-group-item" (click)="recibebarbero('Depilacion con navaja de ceja')">
+                                Depilacion con navaja de ceja</li>
+                            <li class="list-group-item" (click)="recibebarbero('Arreglo de barba')">Arreglo de barba
+                            </li>
+                            <li class="list-group-item" (click)="recibebarbero('Bigote')">Bigote</li>
+                            <li class="list-group-item" (click)="recibebarbero('Bigote + barba')">Bigote + barba</li>
+                            <li class="list-group-item" (click)="recibebarbero('Limpieza facial básica')">Limpieza
+                                facial básica</li>
+                            <li class="list-group-item" (click)="recibebarbero('Limpieza facial profunda')">Limpieza
+                                facial profunda</li>
+                            <li class="list-group-item" (click)="recibebarbero('Rayitos parciales de hombre (40%)')">
+                                Rayitos parciales de hombre (40%)</li>
+                            <li class="list-group-item" (click)="recibebarbero('Rayitos normal de hombre (40%) desde')">
+                                Rayitos normales de hombre (40%) desde</li>
+                            <li class="list-group-item" (click)="recibebarbero('Permanente parcial de hombre (40%)')">
+                                Permanente parcial de hombre (40%)</li>
+                            <li class="list-group-item" (click)="recibebarbero('Permanente normal de hombre (40%)')">
+                                Permanente normal de hombre (40%)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-8">
+                <div class="card full-height scrollparacarta" style="width: 100%;">
+                    <div class="card-body">
+                        <div class="letradecorada">
+                            <h5 class="card-title">Factura</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div *ngIf="pantalla==4">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-4">
+                <div class="card full-height scrollparacarta" style="width:100%">
+                    <div class="card-body">
+                        <ul class="list-group">
+                            <li class="list-group-item" (click)="recibemaquillista('Makeup cosial día')">Makeuo social
+                                día</li>
+                            <li class="list-group-item" (click)="recibemaquillista('Maquillaje de fiesta o noche')">
+                                Maquillaje de fiesta o noche</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-8">
+                <div class="card full-height scrollparacarta" style="width: 100%;">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <ul *ngFor="let item of factura">
+                                <li>{{item}}</li>
+                            </ul>
+                        </h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div *ngIf="pantalla==5">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-4">
+                <div class="card full-height scrollparacarta" style="width:100%">
+                    <div class="card-body">
+                        <ul class="list-group">
+                            <li class="list-group-item"
+                                (click)="recibepromocion('Maquillaje más ondas,promoción desde')">Maquillaje más
+                                ondas,promoción desde</li>
+                            <li class="list-group-item" (click)="recibepromocion('Base mas mechas desde')">Base mas
+                                mechas desde</li>
+                            <li class="list-group-item" (click)="recibepromocion('Depilación de cejas y pigmentación')">
+                                Depilación de cejas y pigmentación</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-8">
+                <div class="card full-height scrollparacarta" style="width: 100%;">
+                    <div class="card-body">
+                        <div class="letradecorada">
+                            <h5 class="card-title">Factura</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

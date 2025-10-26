@@ -1,0 +1,9 @@
+/* You can add global styles to this file, and also import other style files */
+.navbar .nav-link.active {
+  font-weight: 600;
+  border-bottom: 2px solid #fff;
+}
+.fondo-rosado {
+  background-color: #ffb6c1;
+  color: black;
+}

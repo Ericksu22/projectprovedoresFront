@@ -1,0 +1,69 @@
+<div class="container-fluid">
+    <div class="row">
+        <div class="col centrado letra">
+            <br>
+            <h1 class="letra1"><b>INICIAR SESIÓN</b> </h1>
+            <br>
+        </div>
+    </div>
+</div>
+
+<br>
+<br>
+
+
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-4"></div>
+        <div class="col-4">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col">
+                        <div class="card carta" style="width: 100%; height: 100%;">
+                            <div class="card-body">
+                                <div class="container-fluid">
+                                    <div class="row">
+                                        <div class="col">
+                                            <div>
+                                                <div>
+                                                    <label>
+                                                        <h4>Usuario</h4>
+                                                    </label><br>
+                                                    <input type="text" id="valor" name="valor" [(ngModel)]="usuario"
+                                                        class="form-control">
+                                                </div>
+                                                <br>
+                                                <div>
+                                                    <label>
+                                                        <h4>Contraseña</h4>
+                                                    </label><br>
+                                                    <input type="text" id="valor" name="valor" [(ngModel)]="pass"
+                                                        class="form-control">
+                                                    <div class="d-grid gap-2 col-6 mx-auto">
+                                                        <br>
+                                                        <button class="btn btn-primary" type="button"
+                                                            (click)="metodoLogin()">aceptar</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-8">
+                        <a [routerLink]="['/registro']" routerLinkActive="router-link-active">registro</a>
+                    </div>
+                    <div class="col-4">
+                        <a href="">olvido contraseña</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-4"></div>
+    </div>
+</div>
